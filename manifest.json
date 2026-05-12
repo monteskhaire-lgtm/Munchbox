@@ -1,0 +1,25 @@
+{
+  "name": "MunchBox — Premium Snack Shop",
+  "short_name": "MunchBox",
+  "description": "Order premium snacks delivered to your door.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#1a1108",
+  "theme_color": "#f04e23",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%231a1108'/%3E%3Ctext x='256' y='340' font-size='260' text-anchor='middle'%3E🍿%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%231a1108'/%3E%3Ctext x='256' y='340' font-size='260' text-anchor='middle'%3E🍿%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "shopping"]
+}
